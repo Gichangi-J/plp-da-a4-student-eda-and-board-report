@@ -20,4 +20,4 @@
    - `breakdowns_filters.png`: branch/product/channel charts and filter controls.
 
 ## Published dashboard
-**Public Looker Studio URL:** ADD_REAL_PUBLIC_URL_HERE
+[**Public Looker Studio URL:** ADD_REAL_PUBLIC_URL_HERE](https://datastudio.google.com/reporting/e164e709-f687-4db1-bdbd-83c468ef27b9)
